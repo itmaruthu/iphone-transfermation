@@ -1,0 +1,14 @@
+{
+  "name": "iphone-scroll-showcase",
+  "version": "1.0.0",
+  "description": "Apple-style iPhone scroll animation showcase using a sequence of images",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
